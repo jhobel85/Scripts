@@ -1,0 +1,157 @@
+{
+  "health": {
+    "keywords": [
+      "doctor",
+      "appointment",
+      "medication",
+      "prescription",
+      "health",
+      "medical",
+      "hospital",
+      "clinic",
+      "patient",
+      "disease",
+      "therapy",
+      "vaccination"
+    ],
+    "notebooks": [
+      "Health",
+      "Medical",
+      "Doctor",
+      "Healthcare"
+    ]
+  },
+  "insurance": {
+    "keywords": [
+      "insurance",
+      "policy",
+      "premium",
+      "coverage",
+      "renewal",
+      "claim",
+      "deductible",
+      "beneficiary",
+      "policy number",
+      "insurer"
+    ],
+    "notebooks": [
+      "Insurance",
+      "Insurance Policy",
+      "Policies"
+    ]
+  },
+  "work": {
+    "keywords": [
+      "work",
+      "job",
+      "salary",
+      "contract",
+      "project",
+      "team",
+      "employment",
+      "company",
+      "boss",
+      "colleague",
+      "payroll",
+      "benefits",
+      "it",
+      "development",
+      "engineer"
+    ],
+    "notebooks": [
+      "Work",
+      "Projects",
+      "IT",
+      "Job",
+      "Employment"
+    ]
+  },
+  "family": {
+    "keywords": [
+      "family",
+      "birthday",
+      "anniversary",
+      "relatives",
+      "mother",
+      "father",
+      "brother",
+      "sister",
+      "child",
+      "parent",
+      "genealogy",
+      "reunion"
+    ],
+    "notebooks": [
+      "Family",
+      "Personal",
+      "Relatives"
+    ]
+  },
+  "car": {
+    "keywords": [
+      "car",
+      "vehicle",
+      "maintenance",
+      "repair",
+      "registration",
+      "insurance",
+      "service",
+      "mechanic",
+      "fuel",
+      "tire",
+      "engine",
+      "driving"
+    ],
+    "notebooks": [
+      "Car",
+      "Vehicle",
+      "Automobile"
+    ]
+  },
+  "real_estate": {
+    "keywords": [
+      "house",
+      "property",
+      "apartment",
+      "mortgage",
+      "real estate",
+      "rent",
+      "lease",
+      "building",
+      "construction",
+      "renovation",
+      "home",
+      "address"
+    ],
+    "notebooks": [
+      "Real Estate",
+      "Property",
+      "Housing",
+      "Home"
+    ]
+  },
+  "documents": {
+    "keywords": [
+      "document",
+      "certificate",
+      "personal",
+      "finance",
+      "financial",
+      "tax",
+      "account",
+      "banking",
+      "receipt",
+      "invoice",
+      "bill",
+      "credential",
+      "password"
+    ],
+    "notebooks": [
+      "Documents",
+      "Finance",
+      "Financial",
+      "Personal Finance",
+      "Backup"
+    ]
+  }
+}
